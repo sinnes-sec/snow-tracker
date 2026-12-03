@@ -2613,3 +2613,103 @@ date,resort,depth_cm,last72_cm,next72_cm,verdict,best_day
 2026-12-02,"Serfaus-Fiss-Ladis",33,0,0,CLOSED,
 2026-12-02,"Oberstdorf",12,0,0,CLOSED,
 2026-12-02,"Garmisch-Classic",4,1,0,CLOSED,
+2026-12-03,"Courchevel",66,0,0,GOOD,2026-12-05
+2026-12-03,"Val Thorens",69,0,0,GOOD,2026-12-06
+2026-12-03,"Alpe d'Huez",62,0,0,GOOD,2026-12-08
+2026-12-03,"Bardonecchia",8,0,0,GOOD,2026-12-07
+2026-12-03,"Les 2 Alpes",61,0,0,GOOD,2026-12-05
+2026-12-03,"Val d'Isère",104,0,0,GOOD,2026-12-06
+2026-12-03,"Verbier",86,0,0,GOOD,2026-12-05
+2026-12-03,"Cervinia",66,0,0,GOOD,2026-12-05
+2026-12-03,"Courmayeur",58,0,0,GOOD,2026-12-05
+2026-12-03,"La Thuile",75,0,0,GOOD,2026-12-05
+2026-12-03,"Tignes",85,0,0,GOOD,2026-12-06
+2026-12-03,"Chamonix",68,0,0,GOOD,2026-12-05
+2026-12-03,"Pila",78,0,0,GOOD,2026-12-05
+2026-12-03,"Crans-Montana",63,0,0,GOOD,2026-12-06
+2026-12-03,"Mürren",42,0,0,GOOD,2026-12-07
+2026-12-03,"Grimentz-Zinal",71,0,0,GOOD,2026-12-05
+2026-12-03,"Méribel",70,0,0,GOOD,2026-12-05
+2026-12-03,"Serre Chevalier",26,0,0,GOOD,2026-12-07
+2026-12-03,"Champoluc (Monterosa)",65,0,0,GOOD,2026-12-04
+2026-12-03,"Gressoney",63,0,0,GOOD,2026-12-05
+2026-12-03,"Belalp",64,0,0,GOOD,2026-12-05
+2026-12-03,"Zermatt",58,0,0,GOOD,2026-12-05
+2026-12-03,"Engelberg",49,0,0,GOOD,2026-12-05
+2026-12-03,"Laax",43,0,0,GOOD,2026-12-03
+2026-12-03,"Andermatt",42,0,0,GOOD,2026-12-03
+2026-12-03,"Sauze d'Oulx",3,0,0,GOOD,2026-12-08
+2026-12-03,"Villars-Gryon",50,0,0,GOOD,2026-12-05
+2026-12-03,"Les Contamines",43,0,0,GOOD,2026-12-05
+2026-12-03,"Flaine",60,0,0,OK,2026-12-09
+2026-12-03,"Lech Zürs",30,0,0,OK,2026-12-09
+2026-12-03,"St. Anton",30,0,0,OK,2026-12-09
+2026-12-03,"Ischgl",32,0,0,OK,2026-12-09
+2026-12-03,"Limone Piemonte",2,0,0,THIN,
+2026-12-03,"Prato Nevoso",2,0,0,THIN,
+2026-12-03,"Montgenèvre",14,0,0,THIN,
+2026-12-03,"Aprica",15,0,0,THIN,
+2026-12-03,"Adelboden-Lenk",29,0,0,THIN,
+2026-12-03,"St. Moritz",32,0,0,THIN,
+2026-12-03,"Arosa Lenzerheide",27,0,0,THIN,
+2026-12-03,"Davos",34,0,0,THIN,
+2026-12-03,"Flumserberg",13,0,0,THIN,
+2026-12-03,"Hoch-Ybrig",11,0,0,THIN,
+2026-12-03,"Livigno",32,0,0,THIN,
+2026-12-03,"Madonna di Campiglio",25,0,0,THIN,
+2026-12-03,"Passo Tonale",29,0,0,THIN,
+2026-12-03,"Brandnertal",18,0,0,THIN,
+2026-12-03,"Obereggen",31,0,0,THIN,
+2026-12-03,"Silvretta Montafon",28,0,0,THIN,
+2026-12-03,"Cortina d'Ampezzo",29,0,0,THIN,
+2026-12-03,"Kronplatz",8,0,0,THIN,
+2026-12-03,"Axamer Lizum",21,2,0,THIN,
+2026-12-03,"Kühtai",33,1,0,THIN,
+2026-12-03,"Obergurgl",31,0,0,THIN,
+2026-12-03,"Sölden",37,0,0,THIN,
+2026-12-03,"Zugspitze",31,2,0,THIN,
+2026-12-03,"Kitzbühel",9,0,0,THIN,
+2026-12-03,"Turini-Camp d'Argent",5,0,0,CLOSED,
+2026-12-03,"Gréolières-les-Neiges",0,0,0,CLOSED,
+2026-12-03,"La Colmiane",0,0,0,CLOSED,
+2026-12-03,"Isola 2000",13,0,0,CLOSED,
+2026-12-03,"Roubion",1,0,0,CLOSED,
+2026-12-03,"Auron",5,0,0,CLOSED,
+2026-12-03,"Valberg",1,0,0,CLOSED,
+2026-12-03,"Artesina",2,0,0,CLOSED,
+2026-12-03,"Pra Loup",5,0,0,CLOSED,
+2026-12-03,"Les Orres",1,0,0,CLOSED,
+2026-12-03,"Risoul-Vars",25,0,0,CLOSED,
+2026-12-03,"Orcières Merlette",63,0,0,CLOSED,
+2026-12-03,"Sestriere",7,0,0,CLOSED,
+2026-12-03,"Superdévoluy",9,0,0,CLOSED,
+2026-12-03,"Puy-Saint-Vincent",17,0,0,CLOSED,
+2026-12-03,"La Grave",55,0,0,CLOSED,
+2026-12-03,"Chamrousse",15,0,0,CLOSED,
+2026-12-03,"Val Cenis",51,0,0,CLOSED,
+2026-12-03,"Valloire",16,0,0,CLOSED,
+2026-12-03,"La Rosière",57,0,0,CLOSED,
+2026-12-03,"Sainte-Foy-Tarentaise",84,0,0,CLOSED,
+2026-12-03,"Valmorel",54,0,0,CLOSED,
+2026-12-03,"La Plagne",107,0,0,CLOSED,
+2026-12-03,"Champéry",12,0,0,CLOSED,
+2026-12-03,"La Clusaz",17,0,0,CLOSED,
+2026-12-03,"Les Arcs",103,0,0,CLOSED,
+2026-12-03,"Les Saisies",16,0,0,CLOSED,
+2026-12-03,"Avoriaz",51,0,0,CLOSED,
+2026-12-03,"Saas-Fee",61,0,0,CLOSED,
+2026-12-03,"Savognin",18,0,0,CLOSED,
+2026-12-03,"Bormio",19,0,0,CLOSED,
+2026-12-03,"Stoos",40,1,0,CLOSED,
+2026-12-03,"Folgarida-Marilleva",15,0,0,CLOSED,
+2026-12-03,"Pejo",27,0,0,CLOSED,
+2026-12-03,"Santa Caterina Valfurva",31,0,0,CLOSED,
+2026-12-03,"San Martino di Castrozza",28,0,0,CLOSED,
+2026-12-03,"Damüls-Mellau",18,0,0,CLOSED,
+2026-12-03,"Nauders",26,0,0,CLOSED,
+2026-12-03,"Val Gardena",30,0,0,CLOSED,
+2026-12-03,"Alta Badia",30,0,0,CLOSED,
+2026-12-03,"Serfaus-Fiss-Ladis",26,0,0,CLOSED,
+2026-12-03,"Oberstdorf",13,0,0,CLOSED,
+2026-12-03,"Garmisch-Classic",4,1,0,CLOSED,
+2026-12-03,"Mayrhofen",17,0,0,CLOSED,
